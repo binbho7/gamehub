@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "snapshotDate": "2026-10-07",
+  "snapshotDate": "2026-12-07",
   "games": [
+    {
+      "slug": "007-first-light",
+      "title": "007 First Light",
+      "description": "During a retrieval operation in Iceland, trainee aircrewman James Bond becomes the sole survivor after both helicopters are shot down. His defiant rescue of captive scientists catches the attention of MI6, and he is recruited into the revitalized 00 program. After months of training, Bond's team is ambushed by a rogue agent's assassins in Slovakia, killing and wounding several recruits. Bond's investigation uncovers a conspiracy involving Sir Nicholas Webb, an AI pioneer whose quantum supercomputer THEIA has been making fatal errors that Webb is covering up through terrorism. When Webb leverages stolen MI6 data for immunity, Bond goes rogue, teaming with thief Isola Vale to infiltrate Webb's Antarctic base and destroy his replacement AI, HYPERION. After a final confrontation with Webb's son Damien in the tunnels beneath MI6, Bond earns his 00 status and designates himself 007, vowing to track down Isola and recover the stolen THEIA core.",
+      "releaseDate": "2026-05-26",
+      "status": "released",
+      "developer": "IO Interactive",
+      "publisher": "IO Interactive",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Shooter"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "shooter"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/ef374e5e4ede8c71f32d455652bc00f2fa7c035e/ss_ef374e5e4ede8c71f32d455652bc00f2fa7c035e.1920x1080.jpg?t=1796125511",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/18787f52adabf0e5248548ed83562e6aac88f94d/ss_18787f52adabf0e5248548ed83562e6aac88f94d.1920x1080.jpg?t=1796125511",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/43c8cf3875cb6643ac7d8244e9fd39381609814a/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a.1920x1080.jpg?t=1796125511",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/c1e68b9b3d1c55b9d62f4041c6fbfefe329a236c/ss_c1e68b9b3d1c55b9d62f4041c6fbfefe329a236c.1920x1080.jpg?t=1796125511",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/d076a739da6136dc4da2c48750eb6f780d4f826d/ss_d076a739da6136dc4da2c48750eb6f780d4f826d.1920x1080.jpg?t=1796125511",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/7683959b09f7863c5eb23bfdbcf039269765b5d6/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx79u.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/2e3f04c42cca344dd3ca0be30c5078719bce23ed/ss_2e3f04c42cca344dd3ca0be30c5078719bce23ed.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx79v.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/22b94f7aa04496557f7b8b797abe8e81c8ac8d94/ss_22b94f7aa04496557f7b8b797abe8e81c8ac8d94.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyx6q.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/5cef2b25b774b09bc30780457370f734021d207a/ss_5cef2b25b774b09bc30780457370f734021d207a.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scyx6r.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/ad4dfe02d7c437ba916114d8b1626dec348a6ca1/ss_ad4dfe02d7c437ba916114d8b1626dec348a6ca1.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx79w.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/d134165918bca5b3d420c68ccde8ace5c826c725/ss_d134165918bca5b3d420c68ccde8ace5c826c725.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz0hs.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/d4b2566b28d98b12ac4f018b951c45d529894c05/ss_d4b2566b28d98b12ac4f018b951c45d529894c05.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scx79x.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/1550126dc773dde15731f670725e6880e0abf5ea/ss_1550126dc773dde15731f670725e6880e0abf5ea.1920x1080.jpg?t=1796125511",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz0ht.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/77725bbd5a29b4bd0e7b563983a17591dd942233/ss_77725bbd5a29b4bd0e7b563983a17591dd942233.1920x1080.jpg?t=1796125511"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://ioi.dk/007firstlightgame"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/3768760/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
     {
       "slug": "7-days-to-die",
       "title": "7 Days to Die",
@@ -451,6 +523,71 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/916440/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "apex-legends",
+      "title": "Apex Legends™",
+      "description": "A WORLD WHERE ANYTHING GOES\n\nThe Frontier War is over. After hundreds of years of conflict between the Interstellar Manufacturing Corporation and the Militia founded to fight them, the far-off region of space known as the Frontier can finally know peace.\n\nBut liberation can come at a cost: when the IMC and the Militia departed, they took everything of value and left the Frontier worlds in disarray. With no way to support themselves, the people of the Frontier had no choice but to leave their homes. The brave relocated to the Outlands.\n\nA remote cluster of planets on the fringes of the Frontier, the Outlands are untouched by war and teeming with resources and opportunity. But life is cheap here, and danger lurks around every corner. Its pioneers, explorers, and outlaws used to spend their lives locked in an endless power struggle – now, they settle their differences in the Apex Games, a bloodsport where Legends from all corners of the Frontier compete for money, fame, and glory.",
+      "releaseDate": "2020-11-04",
+      "status": "released",
+      "developer": "Respawn",
+      "publisher": "Electronic Arts",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Free To Play",
+        "Shooter",
+        "Tactical"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "free-to-play",
+        "shooter",
+        "tactical"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/9fbf2ae1cf580d02297a15b2bc9bf3f5b4ad7701/capsule_231x87.jpg?t=1794958367",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/61bab081f3fdc1373da42fa962497ed2ea760890/ss_61bab081f3fdc1373da42fa962497ed2ea760890.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/51c8778e7d61d7834436c2e68084b17243711505/ss_51c8778e7d61d7834436c2e68084b17243711505.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/f591a8185a61079f0d43ef2a59002f00ef496ffd/ss_f591a8185a61079f0d43ef2a59002f00ef496ffd.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d/ss_756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/990eed82d89b5c403168804b6b891cb7acc93426/ss_990eed82d89b5c403168804b6b891cb7acc93426.1920x1080.jpg?t=1794958367",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6vb4.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://www.ea.com/games/apex-legends"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/1172470/"
         }
       ],
       "videos": [],
@@ -961,6 +1098,71 @@
       }
     },
     {
+      "slug": "call-of-duty-modern-warfare-4",
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "description": "War erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens to destabilize the world in Call of Duty: Modern Warfare 4. A young squad of South Korean soldiers fights to survive on the collapsing front lines, while half a world away a vengeful Captain Price wages a personal war from the shadows as he stays one step ahead of those hunting him. As Price’s off-book mission collides with the forces behind the invasion, the war spreads beyond anyone’s control.",
+      "releaseDate": "2026-10-22",
+      "status": "released",
+      "developer": "Activision Shanghai",
+      "publisher": "Activision",
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "shooter"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/22eeb7b79a4053916a834d83330fe3934bd9650b/ss_22eeb7b79a4053916a834d83330fe3934bd9650b.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/3b091c0e1911b3b070baa3ae40471a9ec4a98ab7/ss_3b091c0e1911b3b070baa3ae40471a9ec4a98ab7.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ef9d52864b9713b4cab9a89229a5904479762ebe/ss_ef9d52864b9713b4cab9a89229a5904479762ebe.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/e84101a7dbd98363f74472d8f00bdf6bdd12a1ad/ss_e84101a7dbd98363f74472d8f00bdf6bdd12a1ad.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3n.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/93aa0eac83c48c377f3468b3ba2991d88ac4acad/ss_93aa0eac83c48c377f3468b3ba2991d88ac4acad.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3o.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6ca6c51b637af5c1ced34982a0f35150638b2284/ss_6ca6c51b637af5c1ced34982a0f35150638b2284.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3t.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://www.callofduty.com/"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/4435490/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
       "slug": "celeste",
       "title": "Celeste",
       "description": "Set on a fictional version of Mount Celeste, it follows a young woman named Madeline who attempts to climb the mountain, and must face her inner demons in her quest to reach the summit.",
@@ -1329,6 +1531,86 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/1621690/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "crimson-desert-enhanced",
+      "title": "Crimson Desert Enhanced",
+      "description": "A devastating ambush in the deep of night by their sworn enemies the Black Bears leaves members of the Greymanes dead or scattered across the continent. Kliff – having lost his Greymane comrades, his family in all but name – is determined to reunite with the survivors, rebuild the fallen Greymanes, and reclaim what was lost. But on a journey where alliances are forged, dangers abound, and mysterious factions are uncovered, Kliff will come to realize that an unprecedented threat and a destiny greater than he imagined await him.​",
+      "releaseDate": "2026-03-19",
+      "status": "released",
+      "developer": "Pearl Abyss",
+      "publisher": "Pearl Abyss",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure"
+      ],
+      "platformSlugs": [
+        "windows",
+        "macos"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/9fef3b5648defc30432d4b3221296350354b8742/capsule_231x87.jpg?t=1795743151",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/286938f408f5f0c6409f49584f33e8d497433123/ss_286938f408f5f0c6409f49584f33e8d497433123.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/91f6ddd6a4cc0f704bee1956701a3f36447fe02a/ss_91f6ddd6a4cc0f704bee1956701a3f36447fe02a.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/a14943bf53cb2d32075ed7c42ee50ea085e49fea/ss_a14943bf53cb2d32075ed7c42ee50ea085e49fea.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b24b12cb001104fe90753f043a7f788c705593c2/ss_b24b12cb001104fe90753f043a7f788c705593c2.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/669119c3747653f41a46c59f213168448d094e04/ss_669119c3747653f41a46c59f213168448d094e04.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4b178bdd24ed576458116d8d3383b5352dad0fae/ss_4b178bdd24ed576458116d8d3383b5352dad0fae.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/55e514af688f459364b3d0ffb288faf73580c8e5/ss_55e514af688f459364b3d0ffb288faf73580c8e5.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/d889c95c5f37b3a081cc7be68daf4ad2ffb9e291/ss_d889c95c5f37b3a081cc7be68daf4ad2ffb9e291.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/ab4e6544853a3ecb4e1e714b0fa706c50144fbbb/ss_ab4e6544853a3ecb4e1e714b0fa706c50144fbbb.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/17861390a1d7e6bbf3c44854605c63d68127afac/ss_17861390a1d7e6bbf3c44854605c63d68127afac.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/acbecac845c724dd50dfece5e420f5c6e4a2d171/ss_acbecac845c724dd50dfece5e420f5c6e4a2d171.1920x1080.jpg?t=1795743151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/10fa299935f8baed56b2311a6d905e2a5d751fa3/ss_10fa299935f8baed56b2311a6d905e2a5d751fa3.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11et8.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/2fd06c82a96ba625e5e348e964e48ca372022549/ss_2fd06c82a96ba625e5e348e964e48ca372022549.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11etg.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/da5b8d5347b66aa994119fc7052ca43896971da9/ss_da5b8d5347b66aa994119fc7052ca43896971da9.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11et7.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b64711208534731f57e0a4595241cdbb43a0cbc2/ss_b64711208534731f57e0a4595241cdbb43a0cbc2.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11et9.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/65dce9f0199332d1dc43aa5dd3684e1967d7a551/ss_65dce9f0199332d1dc43aa5dd3684e1967d7a551.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11etd.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/54b5c0b89a83fd2383b67861c148144461d5a87c/ss_54b5c0b89a83fd2383b67861c148144461d5a87c.1920x1080.jpg?t=1795743151",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11etc.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11eth.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11eta.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11ete.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11etf.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11etb.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://crimsondesert.pearlabyss.com"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/3321460/"
         }
       ],
       "videos": [],
@@ -6945,6 +7227,106 @@
       }
     },
     {
+      "slug": "no-asteroids",
+      "title": "No Asteroids",
+      "description": "An asteroid will hit Earth in 90 days. After spending another 90 days arguing over who should pay, the government hires a miner who brings his own pickaxe, asks for no money and claims the asteroid will pay for itself. Each day the miner travels from the ship to the asteroid, extracts ore while the air supply lasts and returns to sell it for better equipment. Meanwhile, people on Earth watch the work, place bets and trade the land at the projected impact site. Artifacts recovered from the rock are displayed in the ship’s museum, and further mining contracts become available after the main contract.",
+      "releaseDate": "2026-11-24",
+      "status": "released",
+      "developer": "Unruled Games",
+      "publisher": "Unruled Games",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Simulator"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genreSlugs": [
+        "casual",
+        "indie",
+        "simulation",
+        "simulator"
+      ],
+      "platformSlugs": [
+        "windows",
+        "macos"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1796320161",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796320161",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1557480638a245a74dcb7210220ca5a2eae66ecb/ss_1557480638a245a74dcb7210220ca5a2eae66ecb.1920x1080.jpg?t=1796320161",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6d01f427dfeb37082da8d430b5d5b12b3b67636c/ss_6d01f427dfeb37082da8d430b5d5b12b3b67636c.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9j.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d/ss_f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9f.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/dfd261727f625cf97e432a45066d7c5b5ce9b157/ss_dfd261727f625cf97e432a45066d7c5b5ce9b157.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9g.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/257c48244b76b04acc3e0523b3b571d56d77374d/ss_257c48244b76b04acc3e0523b3b571d56d77374d.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9p.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/40f4002bfc428903642ed7d20ebc64ab16c011e9/ss_40f4002bfc428903642ed7d20ebc64ab16c011e9.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9l.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/7ea9fc5fa77e684933dccd044b7a7d8d55518b9e/ss_7ea9fc5fa77e684933dccd044b7a7d8d55518b9e.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9r.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/b3b9f8d55f9385222661b9280699d452f2383015/ss_b3b9f8d55f9385222661b9280699d452f2383015.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbf.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/8a74976735a526bb22f261247662b98e8d7ecf72/ss_8a74976735a526bb22f261247662b98e8d7ecf72.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbm.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/e039bfe0d92cffcd9e56907d00f54c2e46eb612e/ss_e039bfe0d92cffcd9e56907d00f54c2e46eb612e.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbn.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6875f0d7cd61e19eb6e21fc3c2e9705bf13b0b36/ss_6875f0d7cd61e19eb6e21fc3c2e9705bf13b0b36.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nb8.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1c7a9832ae06cc76ac20e33ccf5fea091aaebaef/ss_1c7a9832ae06cc76ac20e33ccf5fea091aaebaef.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbb.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/26eaa82a3b9d49a0c5348c622c39ad64aa900057/ss_26eaa82a3b9d49a0c5348c622c39ad64aa900057.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbc.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/bf2bb27976b076dd648c0909295b75170a165041/ss_bf2bb27976b076dd648c0909295b75170a165041.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbj.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/09e9e2f386c8e16c0f04d9c27de5ab6569a9d02f/ss_09e9e2f386c8e16c0f04d9c27de5ab6569a9d02f.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbe.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/e3cde6e3a2ea92ffff8f8477663e4138e1b5a5fe/ss_e3cde6e3a2ea92ffff8f8477663e4138e1b5a5fe.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nba.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/bc08a81ec4613aef3cc8f3bf300e8a1d903fc111/ss_bc08a81ec4613aef3cc8f3bf300e8a1d903fc111.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbg.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6c8bab60673c4916d63561ac3b374f0eaf374482/ss_6c8bab60673c4916d63561ac3b374f0eaf374482.1920x1080.jpg?t=1796320161",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbk.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9t.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9u.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9h.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9i.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16n9n.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nb9.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbd.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbh.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbi.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16nbl.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://unruledgames.com/games/no-asteroids"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/5527800/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
       "slug": "no-man-s-sky",
       "title": "No Man's Sky",
       "description": "A Traveller wakes on a remote planet with amnesia and must repair their crashed starship. Compelled by an unknown force to reach the centre of the galaxy, the Traveller encounters three alien species and discovers a space anomaly housing two beings, Nada and Polo, who speak of a strange entity at the galaxy's core. Along the way, the Traveller receives transmissions from another lost Traveller named Artemis, investigates their fate, and ultimately comes face to face with the Atlas, a cosmic being managing a simulated universe. The Traveller must choose whether to reset the simulation or reject the Atlas and continue exploring freely.",
@@ -8918,6 +9300,74 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/2124490/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "silent-hill-f",
+      "title": "SILENT HILL f",
+      "description": "In 1960s Japan, Shimizu Hinako's secluded town of Ebisugaoka is consumed by a sudden fog, transforming her home into a haunting nightmare.\n\nAs the town falls silent and the fog thickens, Hinako must navigate the twisted paths of Ebisugaoka, solving complex puzzles and confronting grotesque monsters to survive.",
+      "releaseDate": "2025-09-24",
+      "status": "released",
+      "developer": "NeoBards Entertainment",
+      "publisher": "KONAMI",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "puzzle"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/93e420a6665b42229735a3495b86bd35b7cb8c53/ss_93e420a6665b42229735a3495b86bd35b7cb8c53.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/fdfc1171e15f271eb16750cd0e5575e5e312a6af/ss_fdfc1171e15f271eb16750cd0e5575e5e312a6af.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/212938a6419ccb6f2d2b6bdfe9c09a2600b7d846/ss_212938a6419ccb6f2d2b6bdfe9c09a2600b7d846.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/596675f3269d51ef397a7db04a08199fe1987ff1/ss_596675f3269d51ef397a7db04a08199fe1987ff1.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/c2a0f8efcb4cc01d3046a5c68675f9c811ee90e4/ss_c2a0f8efcb4cc01d3046a5c68675f9c811ee90e4.1920x1080.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/0052fc9d54c4b4f1588b798a6638556c6b5d4db2/ss_0052fc9d54c4b4f1588b798a6638556c6b5d4db2.1920x1080.jpg?t=1770169624",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqot.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/c044355340e36cfbfa67b7e386b71318a1ff75f1/ss_c044355340e36cfbfa67b7e386b71318a1ff75f1.1920x1080.jpg?t=1770169624",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqol.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/60a9221ab0c30b57921644c0e0419d65e7909755/ss_60a9221ab0c30b57921644c0e0419d65e7909755.1920x1080.jpg?t=1770169624",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqos.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/b9add2b5ab7080498ef30b2ebe3da94ce09c9637/ss_b9add2b5ab7080498ef30b2ebe3da94ce09c9637.1920x1080.jpg?t=1770169624",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqoo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqoq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqop.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqor.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqom.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scvqon.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://www.konami.com/games/silenthill/f/"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/2947440/"
         }
       ],
       "videos": [],
