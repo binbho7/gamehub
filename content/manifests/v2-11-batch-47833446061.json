@@ -1,0 +1,48 @@
+{
+  "manifestVersion": "1",
+  "pipelineVersion": "2.10",
+  "policyVersion": "v2.10-production-1",
+  "snapshotDate": "2026-12-07",
+  "items": [
+    {
+      "ordinal": 1,
+      "steamAppId": "2272360"
+    },
+    {
+      "ordinal": 2,
+      "steamAppId": "1172470"
+    },
+    {
+      "ordinal": 3,
+      "steamAppId": "4435490"
+    },
+    {
+      "ordinal": 4,
+      "steamAppId": "216150"
+    },
+    {
+      "ordinal": 5,
+      "steamAppId": "3768760"
+    },
+    {
+      "ordinal": 6,
+      "steamAppId": "4262460"
+    },
+    {
+      "ordinal": 7,
+      "steamAppId": "3321460"
+    },
+    {
+      "ordinal": 8,
+      "steamAppId": "4080220"
+    },
+    {
+      "ordinal": 9,
+      "steamAppId": "2947440"
+    },
+    {
+      "ordinal": 10,
+      "steamAppId": "5527800"
+    }
+  ]
+}
