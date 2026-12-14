@@ -1,0 +1,52 @@
+{
+  "selectionVersion": "2",
+  "pipelineVersion": "2.10",
+  "policyVersion": "v2.10-production-1",
+  "snapshotDate": "2026-12-14",
+  "manifestHash": "fcd652a58ff456b1445064be72ae7ac2be5d6f67eddce76b5eedf9564d1dcc52",
+  "publicationMode": "incremental",
+  "baseArtifactSha256": "9f132b14385ad66cfab5a1b1aa1c98b02812da7c7291fdf3e114e058a6276bd5",
+  "baseGameCount": 155,
+  "items": [
+    {
+      "steamAppId": "2272360",
+      "decision": "exclude"
+    },
+    {
+      "steamAppId": "4262460",
+      "decision": "exclude"
+    },
+    {
+      "steamAppId": "1752080",
+      "decision": "exclude"
+    },
+    {
+      "steamAppId": "1361210",
+      "decision": "include"
+    },
+    {
+      "steamAppId": "4162040",
+      "decision": "include"
+    },
+    {
+      "steamAppId": "1172470",
+      "decision": "include"
+    },
+    {
+      "steamAppId": "5275590",
+      "decision": "exclude"
+    },
+    {
+      "steamAppId": "552990",
+      "decision": "exclude"
+    },
+    {
+      "steamAppId": "4435490",
+      "decision": "include"
+    },
+    {
+      "steamAppId": "1938090",
+      "decision": "exclude"
+    }
+  ]
+}

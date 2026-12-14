@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "snapshotDate": "2026-10-07",
+  "snapshotDate": "2026-12-14",
   "games": [
     {
       "slug": "7-days-to-die",
@@ -451,6 +451,71 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/916440/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "apex-legends",
+      "title": "Apex Legends™",
+      "description": "A WORLD WHERE ANYTHING GOES\n\nThe Frontier War is over. After hundreds of years of conflict between the Interstellar Manufacturing Corporation and the Militia founded to fight them, the far-off region of space known as the Frontier can finally know peace.\n\nBut liberation can come at a cost: when the IMC and the Militia departed, they took everything of value and left the Frontier worlds in disarray. With no way to support themselves, the people of the Frontier had no choice but to leave their homes. The brave relocated to the Outlands.\n\nA remote cluster of planets on the fringes of the Frontier, the Outlands are untouched by war and teeming with resources and opportunity. But life is cheap here, and danger lurks around every corner. Its pioneers, explorers, and outlaws used to spend their lives locked in an endless power struggle – now, they settle their differences in the Apex Games, a bloodsport where Legends from all corners of the Frontier compete for money, fame, and glory.",
+      "releaseDate": "2020-11-04",
+      "status": "released",
+      "developer": "Respawn",
+      "publisher": "Electronic Arts",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Free To Play",
+        "Shooter",
+        "Tactical"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "free-to-play",
+        "shooter",
+        "tactical"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/9fbf2ae1cf580d02297a15b2bc9bf3f5b4ad7701/capsule_231x87.jpg?t=1794958367",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/61bab081f3fdc1373da42fa962497ed2ea760890/ss_61bab081f3fdc1373da42fa962497ed2ea760890.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/51c8778e7d61d7834436c2e68084b17243711505/ss_51c8778e7d61d7834436c2e68084b17243711505.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/f591a8185a61079f0d43ef2a59002f00ef496ffd/ss_f591a8185a61079f0d43ef2a59002f00ef496ffd.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d/ss_756eb71fa6a7f567f132d26c8bfea5c2ff0dee0d.1920x1080.jpg?t=1794958367",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/990eed82d89b5c403168804b6b891cb7acc93426/ss_990eed82d89b5c403168804b6b891cb7acc93426.1920x1080.jpg?t=1794958367",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g1.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g3.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g5.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g4.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc62g2.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc6vb4.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://www.ea.com/games/apex-legends"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/1172470/"
         }
       ],
       "videos": [],
@@ -948,6 +1013,71 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/397540/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "call-of-duty-modern-warfare-4",
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "description": "War erupts on the Korean Peninsula as North Korea launches a full-scale invasion that threatens to destabilize the world in Call of Duty: Modern Warfare 4. A young squad of South Korean soldiers fights to survive on the collapsing front lines, while half a world away a vengeful Captain Price wages a personal war from the shadows as he stays one step ahead of those hunting him. As Price’s off-book mission collides with the forces behind the invasion, the war spreads beyond anyone’s control.",
+      "releaseDate": "2026-10-22",
+      "status": "released",
+      "developer": "Activision Shanghai",
+      "publisher": "Activision",
+      "genres": [
+        "Action",
+        "Shooter"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "shooter"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/22eeb7b79a4053916a834d83330fe3934bd9650b/ss_22eeb7b79a4053916a834d83330fe3934bd9650b.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/3b091c0e1911b3b070baa3ae40471a9ec4a98ab7/ss_3b091c0e1911b3b070baa3ae40471a9ec4a98ab7.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ef9d52864b9713b4cab9a89229a5904479762ebe/ss_ef9d52864b9713b4cab9a89229a5904479762ebe.1920x1080.jpg?t=1794873974",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/e84101a7dbd98363f74472d8f00bdf6bdd12a1ad/ss_e84101a7dbd98363f74472d8f00bdf6bdd12a1ad.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3n.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/93aa0eac83c48c377f3468b3ba2991d88ac4acad/ss_93aa0eac83c48c377f3468b3ba2991d88ac4acad.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3o.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6ca6c51b637af5c1ced34982a0f35150638b2284/ss_6ca6c51b637af5c1ced34982a0f35150638b2284.1920x1080.jpg?t=1794873974",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3p.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3q.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3r.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3s.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13i3t.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://www.callofduty.com/"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/4435490/"
         }
       ],
       "videos": [],
@@ -11061,6 +11191,71 @@
       }
     },
     {
+      "slug": "warhammer-40-000-darktide",
+      "title": "Warhammer 40,000: Darktide",
+      "description": "In the depths of the hive, the seeds of corruption threaten an overwhelming tide of darkness. A heretical cult known as the Admonition seeks to seize control of the planet Atoma Prime and lay waste to its inhabitants. It is up to you and your allies in the Inquisition to root out the enemy before the city succumbs to Chaos.",
+      "releaseDate": "2022-11-30",
+      "status": "released",
+      "developer": "Fatshark",
+      "publisher": "Fatshark",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie",
+        "RPG",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "indie",
+        "rpg",
+        "role-playing-rpg",
+        "shooter"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/1e259fa569483fd9b39fc72ca09d6a141a390aeb/capsule_231x87_alt_assets_22.jpg?t=1796672718",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_e5bfe858d549cb4c488f9f755587496deca96082.1920x1080.jpg?t=1796672718",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8g3o.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_623eb17524442b7a908511fb46fef3366609dbd3.1920x1080.jpg?t=1796672718",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8g3k.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_bb7caeef3cb174a55f6ba87b2fbeb9eb53db2dc9.1920x1080.jpg?t=1796672718",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8g3l.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_d932c7e464f32ab6d1380091d1752ab6b3c4b45b.1920x1080.jpg?t=1796672718",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8g3m.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_1e057a298746ba08f0e9e5f102b5625d577ea389.1920x1080.jpg?t=1796672718",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8g3n.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_eea5f1aae5032babe3f1cdbd0c8e32272f4787c5.1920x1080.jpg?t=1796672718",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_09770c728cb7d208eec817bbbccd2887056ac0bf.1920x1080.jpg?t=1796672718",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_93650972b56461922dbe1eb2613b4f84bab59389.1920x1080.jpg?t=1796672718",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ss_90b6ef5cdfc36d08b1b5237b628823a25087caef.1920x1080.jpg?t=1796672718"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/1361210/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
       "slug": "warhammer-40-000-space-marine-2",
       "title": "Warhammer 40,000: Space Marine 2",
       "description": "The galaxy is in peril. Entire worlds are falling. The Imperium needs you.\n\nEmbody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors. Unleash deadly abilities and an arsenal of devastating weaponry to obliterate the relentless Tyranid hordes.\n\nHold at bay the horrors of the galaxy in epic battles on far-flung planets. Uncover dark secrets and drive back the everlasting night to prove your ultimate loyalty to humanity.\n\nHeed the call of battle.\n\nFor there is only war.",
@@ -11398,6 +11593,89 @@
           "provider": "steam",
           "type": "store",
           "url": "https://store.steampowered.com/app/1235140/"
+        }
+      ],
+      "videos": [],
+      "optional": {
+        "titleCn": null,
+        "rating": null,
+        "systemRequirements": null,
+        "modes": null,
+        "controllerSupport": null,
+        "isFree": null
+      }
+    },
+    {
+      "slug": "zenless-zone-zero",
+      "title": "Zenless Zone Zero",
+      "description": "In the near future, a mysterious natural disaster known as \"Hollows\" has occurred. A new kind of city has emerged in this disaster-ridden world — New Eridu. This last oasis has mastered the technology to co-exist with Hollows and is home to a whole host of chaotic, boisterous, dangerous, and very active factions. As a professional Proxy, you play a crucial role in linking the city and the Hollows. Your story awaits.",
+      "releaseDate": "2026-06-16",
+      "status": "released",
+      "developer": "COGNOSPHERE PTE. LTD.",
+      "publisher": "COGNOSPHERE PTE. LTD.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Free To Play",
+        "Hack and slash/Beat 'em up",
+        "RPG",
+        "Role-playing (RPG)"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "genreSlugs": [
+        "action",
+        "adventure",
+        "free-to-play",
+        "hack-and-slash-beat-em-up",
+        "rpg",
+        "role-playing-rpg"
+      ],
+      "platformSlugs": [
+        "windows"
+      ],
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/020bcdbc840b3c97371868c5e85121c29e97e0e2/capsule_231x87_alt_assets_3.jpg?t=1796162924",
+      "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/07eb134117ff8d3d2dbea488bbdb759398409900/ss_07eb134117ff8d3d2dbea488bbdb759398409900.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4/ss_9528b2f82d6867c0136f08bfe5da8d0c3ecb39d4.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/400256a909fd3a9a48d386081d5e583dc2161c58/ss_400256a909fd3a9a48d386081d5e583dc2161c58.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/3df88f9c300cc1f74b607f63503086ca712ff9bd/ss_3df88f9c300cc1f74b607f63503086ca712ff9bd.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/07cb47b43b90eed721ceefa922dc11f47dad4aec/ss_07cb47b43b90eed721ceefa922dc11f47dad4aec.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/50a27194865a6e3fcbe7295b5766c256c41f02b0/ss_50a27194865a6e3fcbe7295b5766c256c41f02b0.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/0226c5030154cc44209d2824b2ca33c5e3688dfe/ss_0226c5030154cc44209d2824b2ca33c5e3688dfe.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/75f43424df391a68f1ea60e11f1077285e9e2523/ss_75f43424df391a68f1ea60e11f1077285e9e2523.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/36a2a303aba92a472b95adc8ecb6440bf8e706f9/ss_36a2a303aba92a472b95adc8ecb6440bf8e706f9.1920x1080.jpg?t=1796162924",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/2a14c91d19eee69d315417a468b96b75624b64c1/ss_2a14c91d19eee69d315417a468b96b75624b64c1.1920x1080.jpg?t=1796162924",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scte48.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scte49.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scte4b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjo.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjp.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjr.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjs.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjt.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14m5b.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14m5c.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14m5d.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14m5e.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc14m5f.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hnv.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sch7o8.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hjq.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10hju.jpg"
+      ],
+      "officialLinks": [
+        {
+          "provider": "steam",
+          "type": "official_website",
+          "url": "https://zenless.hoyoverse.com/"
+        },
+        {
+          "provider": "steam",
+          "type": "store",
+          "url": "https://store.steampowered.com/app/4162040/"
         }
       ],
       "videos": [],
